@@ -1,4 +1,4 @@
-Sie suchen die Deutsche Version?
+Sie suchen die [deutsche Version](https://github.com/Schababerle-Digital/shopware6-url-shortener/wiki/Konfigurationsanleitung)?
 ***
 
 # URL Shortener
