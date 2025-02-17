@@ -1,4 +1,4 @@
-Searching for the [english version](https://github.com/Schababerle-Digital/shopware6-url-shortener/wiki/English/_edit)?
+Searching for the [english version](https://github.com/Schababerle-Digital/shopware6-url-shortener/wiki/Configuration-guide)?
 ***
 
 # URL Shortener
